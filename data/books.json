@@ -2957,5 +2957,177 @@
             "medium-paced"
         ],
         "mainTag": "science fiction"
+    },
+    {
+        "id": 149,
+        "bookTitle": "As You Wake, Break the Shell ",
+        "authors": [
+            "Becky Chambers"
+        ],
+        "isbn": 9780062936066,
+        "cover": "https://cdn.thestorygraph.com/vzzgixwkskvs6bnj0fbzzxck993t",
+        "moreInfo": "https://app.thestorygraph.com/books/34c908f8-980c-4ffa-b885-f3da548ecb6b",
+        "dateRead": "10/21/2026",
+        "tags": [
+            "fiction",
+            "lgbtqi+",
+            "science fiction",
+            "adventurous",
+            "medium-paced"
+        ],
+        "mainTag": "science fiction"
+    },
+    {
+        "id": 150,
+        "bookTitle": "Platform Decay ",
+        "authors": [
+            "Martha Wells"
+        ],
+        "isbn": 9781250827005,
+        "cover": "https://cdn.thestorygraph.com/a0mtid3w7zxnz43748uersueeju6",
+        "moreInfo": "https://app.thestorygraph.com/books/6583d9e1-6345-478a-b75a-4f4c2d645e8b",
+        "dateRead": "10/28/2026",
+        "tags": [
+            "fiction",
+            "science fiction",
+            "adventurous",
+            "funny",
+            "tense",
+            "fast-paced"
+        ],
+        "mainTag": "science fiction"
+    },
+    {
+        "id": 151,
+        "bookTitle": "Klara and the Sun ",
+        "authors": [
+            "Kazuo Ishiguro"
+        ],
+        "isbn": " ‎ 9780593318171",
+        "cover": "https://cdn.thestorygraph.com/jqvmkn0zasfdv9gpg8gp0zp1rykj",
+        "moreInfo": "https://app.thestorygraph.com/books/a7750f21-afd0-4205-b2b6-18b178224076",
+        "dateRead": "11/08/2026",
+        "tags": [
+            "fiction",
+            "dystopian",
+            "science fiction",
+            "reflective",
+            "medium-paced"
+        ],
+        "mainTag": "dystopian"
+    },
+    {
+        "id": 152,
+        "bookTitle": "Vera Wong's Unsolicited Advice for Murderers ",
+        "authors": [
+            "Jesse Q. Sutanto"
+        ],
+        "isbn": 9780593546178,
+        "cover": "https://cdn.thestorygraph.com/v8gj8vchwwh03u0iadrnluy0bjpk",
+        "moreInfo": "https://app.thestorygraph.com/books/f3525c74-5efe-41a8-a8fe-efb02b7fd7f2",
+        "dateRead": "11/13/2026",
+        "tags": [
+            "fiction",
+            "mystery",
+            "funny",
+            "lighthearted",
+            "medium-paced"
+        ],
+        "mainTag": "mystery"
+    },
+    {
+        "id": 153,
+        "bookTitle": "Xingu ",
+        "authors": [
+            "Edith Wharton"
+        ],
+        "isbn": " ‎ 9781606649985",
+        "cover": "https://cdn.thestorygraph.com/icygxva6k4tch4n8efq6kkop31po",
+        "moreInfo": "https://app.thestorygraph.com/books/b453307d-af21-4cf9-a374-f4a8869c3efa",
+        "dateRead": "11/15/2026",
+        "tags": [
+            "fiction",
+            "short stories",
+            "lighthearted"
+        ],
+        "mainTag": "short stories"
+    },
+    {
+        "id": 154,
+        "bookTitle": "Random Sh*t Flying Through the Air",
+        "authors": [
+            "Jackson Ford"
+        ],
+        "isbn": 9780316519182,
+        "cover": "https://cdn.thestorygraph.com/pck08ypuidn63rwzu2robi3x8l2l",
+        "moreInfo": "https://app.thestorygraph.com/books/3c30735f-dec6-4bea-8803-d2f8b6e86944",
+        "dateRead": "11/23/2026",
+        "tags": [
+            "fiction",
+            "science fiction",
+            "adventurous",
+            "fast-paced"
+        ],
+        "mainTag": "adventurous"
+    },
+    {
+        "id": 155,
+        "bookTitle": "Monsters of Ohio ",
+        "authors": [
+            "John Scalzi"
+        ],
+        "isbn": 9780765389046,
+        "cover": "https://cdn.thestorygraph.com/dpqe88ik8edd55i1ysv315q492ny",
+        "moreInfo": "https://app.thestorygraph.com/books/87a2914a-5e89-4628-8c82-1a7f6e7228cb",
+        "dateRead": "11/28/2026",
+        "tags": [
+            "fiction",
+            "science fiction",
+            "funny",
+            "lighthearted",
+            "fast-paced"
+        ],
+        "mainTag": "science fiction"
+    },
+    {
+        "id": 156,
+        "bookTitle": "The Secret of Secrets ",
+        "authors": [
+            "Dan Brown"
+        ],
+        "isbn": 9780385546928,
+        "cover": "https://cdn.thestorygraph.com/bnjacnnlrmok4svl18xfrz1qn2i4",
+        "moreInfo": "https://app.thestorygraph.com/books/75d1a519-2c1a-4a77-991b-220cdb6e51bd",
+        "dateRead": "12/13/2026",
+        "tags": [
+            "fiction",
+            "mystery",
+            "thriller",
+            "adventurous",
+            "tense",
+            "medium-paced"
+        ],
+        "mainTag": "thriller"
+    },
+    {
+        "id": 157,
+        "bookTitle": "Let It Snow: Three Holiday Romances ",
+        "authors": [
+            "John Green",
+            "Maureen Johnson",
+            "Lauren Myracle"
+        ],
+        "isbn": 9780142412145,
+        "cover": "https://cdn.thestorygraph.com/lxcvb455a5g1jph8s4ifhhhqeduh",
+        "moreInfo": "https://app.thestorygraph.com/books/cbd056d8-8c05-443f-8f85-654c88da9156",
+        "dateRead": "12/19/2026",
+        "tags": [
+            "fiction",
+            "romance",
+            "funny",
+            "lighthearted",
+            "medium-paced"
+        ],
+        "mainTag": "romance"
     }
 ]
